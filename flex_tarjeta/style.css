@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 650px;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  margin-top: 5rem;
+  margin-left: 280px;
+}
+.product-card__image {
+  width: 100%;
+  height: auto;
+}
+.product-card__description {
+  margin: 1rem 0;
+}
+.product-card__button {
+  padding: 0.5rem 1rem;
+  background: #0077cc;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.product-card__button--hover:hover {
+  background: #b179d1;
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}

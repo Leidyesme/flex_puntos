@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 850px;
+  margin: 40px auto;
+  background-color: thistle;
+  padding: 20px;
+  border-radius: 10px;
+}
+.contact-form__row {
+  display: flex;
+  gap: 1rem;
+}
+.contact-form__field {
+  flex: 1;
+  padding: 0.5rem;
+  border-radius: 10px;
+}
+.product-card__button {
+  background-color: #0b3f75;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.product-card__button--active:active {
+  background-color: #823b9e;
+}

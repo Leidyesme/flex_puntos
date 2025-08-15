@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.pricing {
+    display: flex;
+    gap: 10px;
+    margin: 180px 40px;
+
+}
+.pricing__card {
+    border: 2px solid #636161;
+    padding: 10px;
+    flex: 1;
+    text-align: center;
+    border-radius: 10px;
+    background-color: #e2dddd;
+    font-size: 25px;
+    font-style: italic;
+}
+.pricing__button {
+    padding: 5px 10px;
+    background: #e6abab;
+    border: 1px solid #494242;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.pricing__button--hover:hover {
+    background: #a0c9c4;
+}

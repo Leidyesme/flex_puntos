@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    list-style: none;
+    padding: 10px;
+    margin: 40px 550px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    width: 150px;
+    background-color: rgb(167, 186, 223);
+}
+.task-list__item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px;
+    font-size: 25px;
+    font-style: italic;
+}
+.task-list__item--hover:hover {
+    border-radius: 10px;
+    background-color: rgb(190, 147, 203);
+}
+.task-list__icon {
+    width: 15px;
+    height: 15px;
+    background: #857e7e;
+    border-radius: 50%;
+}

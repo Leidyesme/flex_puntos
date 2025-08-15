@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.titulo{
+    font-size: 50px;
+    text-align: center;
+    font-style: italic;
+    color: rgb(68, 114, 116);
+    margin: 10px 0;
+}
+.gallery__item {
+  flex: 1 1 calc(25% - 1rem);
+}
+.gallery__item img {
+  width: 500px;
+  height: 300px;
+  display: block;
+  margin: 20px 80px;
+  border: 2px solid #706c6c;
+  padding: 15px;
+  border-radius: 10px;
+}
+.gallery__item--hoover:hover img {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
